@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+src/logs/
+exploratory/logs/
+src/*.png
+src/results.json
